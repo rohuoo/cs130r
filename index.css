@@ -1,0 +1,49 @@
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+body.darkmode {
+  background-color: #171414;
+  color: #FFFFFF
+}
+
+#container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* border: 3px solid black; */
+}
+
+h1 {
+  margin: 0
+}
+
+.subheader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0.5rem;
+  padding: 1.5rem;
+  gap: 1rem;
+  width: 40%;
+  /* border: 1px solid black; */
+  background-color: #B0BDFF;
+  border-radius: 10px;
+}
+
+.subheader h2 {
+  margin: 0;
+}
+
+.subheader p {
+  margin: 0;
+}
+
+#counterDisplay {
+  margin: 0.5rem;
+}
+
+#themeToggle {
+  margin: 0.5rem;
+}
